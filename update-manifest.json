@@ -1,9 +1,9 @@
 {
-  "version": "0.2.25",
+  "version": "0.2.26",
   "platform": "win32",
   "arch": "x64",
   "downloadUrl": "https://github.com/daniel21dev/pos-updates/releases/latest/download/paralel-pos.zip",
-  "sha256": "12a5f5d9a8d68f260f13e4a92864f9668b19af9d42dcda11dec9235d6535351e",
-  "notes": "Permite vender medias unidades configurando el incremento del producto en 0.5. Calcula el precio proporcional y descuenta la existencia correcta en venta normal y Mostrador. Conserva productos enteros por defecto y protege el historial y las devoluciones.",
-  "signature": "DN3hT7ImCdolFXDRg8ouACZ68IOmxJVc6ipbhvSB5bo4XAFuxpth5GSMbtUu+rjsVy7mQwkliG4BMGA6rXBKDw=="
+  "sha256": "c1cf0e6b51df7bec5ebcd9f6506eb3f201ecfdd5925f456089fb80cbdda936f6",
+  "notes": "Reduce el almacenamiento repetido y limpia de forma segura archivos temporales, registros y versiones antiguas. Conserva las ventas pendientes y la compatibilidad con los datos de la caja.",
+  "signature": "hrGbrfiQnpLuLwRdGjru1H7gCVGKWHhH43efz/bgc3m3ZaJBTvliJoydy5K7EnrFPkhTbMOEGFraQ8wIcJ1xDw=="
 }
