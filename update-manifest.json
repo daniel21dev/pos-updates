@@ -1,9 +1,9 @@
 {
-  "version": "0.2.26",
+  "version": "0.2.27",
   "platform": "win32",
   "arch": "x64",
   "downloadUrl": "https://github.com/daniel21dev/pos-updates/releases/latest/download/paralel-pos.zip",
-  "sha256": "c1cf0e6b51df7bec5ebcd9f6506eb3f201ecfdd5925f456089fb80cbdda936f6",
-  "notes": "Reduce el almacenamiento repetido y limpia de forma segura archivos temporales, registros y versiones antiguas. Conserva las ventas pendientes y la compatibilidad con los datos de la caja.",
-  "signature": "hrGbrfiQnpLuLwRdGjru1H7gCVGKWHhH43efz/bgc3m3ZaJBTvliJoydy5K7EnrFPkhTbMOEGFraQ8wIcJ1xDw=="
+  "sha256": "d025956d76b9e1722a18f0c5a733ccfdbb6c1e752337ca7b46f62e7ec0b36cc2",
+  "notes": "Mejora la creación y el guardado seguro de respaldos grandes. Conserva las ventas pendientes, la sesión y la configuración.",
+  "signature": "RTHKbFdGnaCOTJIQOQzv8o3w6qzydUf7ugbPcYBl4L/8Q1vH8jyKLZqRgtMacgASK4VkP3b35zs7O2wGk03rAA=="
 }
