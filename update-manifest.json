@@ -1,9 +1,9 @@
 {
-  "version": "0.2.27",
+  "version": "0.2.28",
   "platform": "win32",
   "arch": "x64",
   "downloadUrl": "https://github.com/daniel21dev/pos-updates/releases/latest/download/paralel-pos.zip",
-  "sha256": "d025956d76b9e1722a18f0c5a733ccfdbb6c1e752337ca7b46f62e7ec0b36cc2",
-  "notes": "Mejora la creación y el guardado seguro de respaldos grandes. Conserva las ventas pendientes, la sesión y la configuración.",
-  "signature": "RTHKbFdGnaCOTJIQOQzv8o3w6qzydUf7ugbPcYBl4L/8Q1vH8jyKLZqRgtMacgASK4VkP3b35zs7O2wGk03rAA=="
+  "sha256": "38f4ab6ab42aeb797a9258e7608f71a98224f9f64d33ad3271de116b42f1cbbb",
+  "notes": "Al guardar o editar un producto, el catálogo confirma el nombre, precio y código y permite abrir la ficha. Si hay un error o se pierde la conexión, conserva la captura e indica cómo reintentar.",
+  "signature": "B1++VGatXpb/MTPdKAMqEF/79DDUFJvPN7g5hjqoV5FDG3nDXdE2LdDw+2zbyHJexaOSWnPxsLVqE3mihC0nCw=="
 }
