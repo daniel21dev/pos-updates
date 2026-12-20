@@ -1,9 +1,9 @@
 {
-  "version": "0.2.29",
+  "version": "0.2.30",
   "platform": "win32",
   "arch": "x64",
   "downloadUrl": "https://github.com/daniel21dev/pos-updates/releases/latest/download/paralel-pos.zip",
-  "sha256": "9d9b921a32b26e7dc0440b0a4790e50288f0c3aa5fb565d8174ff89824e2d2a6",
-  "notes": "Avisos destacados de guardado y rechazo, historial de capturas y verificación de códigos de barras con ceros iniciales.",
-  "signature": "ecoofSm4XVEATV3FpVIurrLRiLHVI4gSw+FwcLgkmpybf/u329Q3oEFI5pD72fCeyT6nadAll1GRojUrfDaSBg=="
+  "sha256": "0d8d1e80e5a26472c2f8743637bd9768f4d480ce3eb40ee33d049326188a481c",
+  "notes": "CRM con agenda de seguimientos, historial de clientes y mejoras en abonos. Compilación b954e4080179",
+  "signature": "DZD9GFYBZBKfqYtKZ8I8QGs/i6RIRS2l+AvZ+SPw2yy1peVi3EHatms4RB46mb52j8/vGZsowLMEt4K8DzfYDA=="
 }
